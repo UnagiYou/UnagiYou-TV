@@ -1,0 +1,6 @@
+<resources>
+    <color name="brand">#D81E4A</color>
+    <color name="window_light">#FFF8F8</color>
+    <color name="window_dark">#140C0E</color>
+    <color name="ic_launcher_background">#1B2540</color>
+</resources>
